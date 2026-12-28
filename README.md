@@ -1,45 +1,62 @@
-# 김재우 · Dev.peon
+<p align="center">
+  <img src="./assets/hero-stage.svg" alt="Jaewoo Kim — Interactive Profile Stage" width="100%" />
+</p>
 
-웹과 모바일 제품을 만들고 운영하는 풀스택 개발자입니다. 커머스와 교육 서비스에서 사용자 화면과 운영 도구를 개발했습니다.
+### Experience
 
-## 프로젝트
+| Company | Role | Focus |
+| --- | --- | --- |
+| **MNKL** | Product Engineer | Commerce UX &amp; Operations Automation |
+| **NEUROCORE** | Full-stack Developer | Custom Client Features |
+| **UCWARE** | Full-stack Developer | EdTech Platform &amp; Enterprise Delivery |
 
-### 누잼
-
-왁뿌볼을 누르거나 키보드 키링을 두드리며 잠깐 쉴 수 있는 감각 놀이 앱입니다.
-
-**담당** · 기획, 디자인, 개발, 운영
-
-[누잼 소개](https://www.nuzam.kr/) · [App Store](https://apps.apple.com/kr/app/id6797218260)
+<br/>
 
 <details>
-<summary>왁뿌볼 화면 보기</summary>
+<summary><b>🖱️ Open Source — koff-pointer</b> · <sub>120Hz Virtual Cursor &amp; -95.1% Token Desktop Agent Runtime (Click to expand)</sub></summary>
+<br/>
 
-화면 속 왁뿌볼을 손끝으로 누르고 문지르며 가지고 놀 수 있습니다.
+<p align="center">
+  <a href="https://github.com/kimjaewoo2233/koff-pointer">
+    <img src="./assets/koff-benchmark.svg" alt="koff-pointer v0.5.0 Token Benchmark" width="100%" />
+  </a>
+</p>
 
-<img src="./assets/nuzam-ball.webp" alt="누잼에서 무지개색 왁뿌볼을 누르는 앱 화면" width="260">
+Cross-platform (**macOS 14+ &amp; Windows 10/11**) desktop agent runtime with zero-dependency native daemons (Swift &amp; `.NET 8`), window-scoped multi-session locks, and 1-command MCP + `SKILL.md` onboarding for **Claude Code**, **Codex**, and **Antigravity**.
+
+```bash
+# macOS
+curl -fsSL https://raw.githubusercontent.com/kimjaewoo2233/koff-pointer/main/scripts/install.sh | bash
+```
+
+```powershell
+# Windows (PowerShell)
+irm https://raw.githubusercontent.com/kimjaewoo2233/koff-pointer/main/scripts/install.ps1 | iex
+```
+
+→ [Explore `koff-pointer` v0.5.0](https://github.com/kimjaewoo2233/koff-pointer)
 
 </details>
 
 <details>
-<summary>키보드 키링과 꾸미기 화면 보기</summary>
+<summary><b>🧩 Tech Stack &amp; Focus</b> · <sub>Web · Backend · Mobile · Native Agent Runtimes (Click to expand)</sub></summary>
+<br/>
 
-키캡을 두드리고, 키링과 왁뿌볼의 색상이나 모양을 취향에 맞게 바꿀 수 있습니다.
-
-<img src="./assets/nuzam-keyring.webp" alt="누잼에서 키보드 키링과 왁뿌볼의 색과 모양을 고르는 설정 화면" width="260">
+| Layer | Technologies |
+| --- | --- |
+| **Frontend** | `React` · `Next.js` · `TypeScript` |
+| **Backend** | `Node.js` · `NestJS` · `Java` · `Spring` |
+| **Mobile** | `React Native` |
+| **Desktop / Agent** | `Swift` (AX / Vision) · `.NET 8` (UIAutomation) · `MCP` |
 
 </details>
 
-## 경력
+<br/>
 
-- **MNKL · Product Engineer** — 커머스 UX와 운영 자동화
-- **NEUROCORE · Full-stack Developer** — 고객사 맞춤 기능
-- **UCWARE · Full-stack Developer** — 교육 서비스 개발·운영 및 고객사 납품 솔루션 유지보수
-
-## 기술
-
-- **웹 프론트엔드** · React, Next.js
-- **백엔드** · Node.js, NestJS, Java, Spring, JSP
-- **모바일** · React Native
-
-[ta3844@naver.com](mailto:ta3844@naver.com)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kimjaewoo2233/kimjaewoo2233/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kimjaewoo2233/kimjaewoo2233/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/kimjaewoo2233/kimjaewoo2233/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>

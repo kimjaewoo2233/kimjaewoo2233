@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="100%" role="img" aria-label="koff-pointer v0.5.0 Token Benchmark">
+  <defs>
+    <linearGradient id="koffBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#58A6FF" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="838.5" height="154.5" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.2" />
+
+  <text x="24" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#F0F6FC">3-App Complex Workflow · Observation Tokens</text>
+  <text x="816" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8B949E">Chrome + Calculator + Blender (lower is better)</text>
+
+  <line x1="24" y1="42" x2="816" y2="42" stroke="#21262D" stroke-width="1" />
+
+  <!-- Row 1: default -->
+  <text x="24" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">agent-desktop v1.4.1 (default)</text>
+  <rect x="292" y="57" width="420" height="16" rx="4" fill="#30363D" />
+  <text x="722" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8B949E">259,890 tok</text>
+
+  <!-- Row 2: tuned -->
+  <text x="24" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#C9D1D9">agent-desktop v1.4.1 (tuned)</text>
+  <rect x="292" y="87" width="254" height="16" rx="4" fill="#484F58" />
+  <text x="556" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#C9D1D9">156,868 tok</text>
+
+  <!-- Row 3: koff-pointer -->
+  <text x="24" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#D2A8FF">koff-pointer v0.5.0</text>
+  <rect x="292" y="118" width="13" height="16" rx="4" fill="url(#koffBar)">
+    <animate attributeName="opacity" values="1;0.75;1" dur="2.4s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="305" cy="126" r="3" fill="#58A6FF">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="316" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#7EE787">7,703 tok</text>
+  <text x="394" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#A371F7">(-95.1% · 20.4× leaner)</text>
+</svg>
