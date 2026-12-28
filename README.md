@@ -39,7 +39,7 @@ irm https://raw.githubusercontent.com/kimjaewoo2233/koff-pointer/main/scripts/in
 </details>
 
 <details>
-<summary><b>🧩 Tech Stack &amp; Focus</b> · <sub>Web · Backend · Mobile · Native Agent Runtimes (Click to expand)</sub></summary>
+<summary><b>🧩 Tech Stack &amp; Focus</b> · <sub>Full-Stack · Agentic Development &amp; Workflow Automation (Click to expand)</sub></summary>
 <br/>
 
 | Layer | Technologies |
@@ -47,7 +47,7 @@ irm https://raw.githubusercontent.com/kimjaewoo2233/koff-pointer/main/scripts/in
 | **Frontend** | `React` · `Next.js` · `TypeScript` |
 | **Backend** | `Node.js` · `NestJS` · `Java` · `Spring` |
 | **Mobile** | `React Native` |
-| **Desktop / Agent** | `Swift` (AX / Vision) · `.NET 8` (UIAutomation) · `MCP` |
+| **Agentic &amp; Automation** | `Agentic Workflows` · `MCP` · `Swift` (AX / Vision) · `.NET 8` (UIAutomation) · `Desktop &amp; Web Automation` |
 
 </details>
 
